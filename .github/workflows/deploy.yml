@@ -1,0 +1,40 @@
+name: Build portfolio
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-portfolio
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    env:
+      SITE_URL: ${{ vars.SITE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: julia-actions/setup-julia@v2
+        with:
+          version: '1.13'
+
+      - name: Install dependencies
+        run: julia --project=. -e 'using Pkg; Pkg.instantiate()'
+
+      - name: Refresh public GitHub contributions
+        continue-on-error: true
+        run: julia --project=. src/refresh_github.jl
+
+      - name: Check and build
+        run: |
+          julia --project=. src/build.jl
+          julia --project=. tests/runtests.jl

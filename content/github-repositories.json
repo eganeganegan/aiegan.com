@@ -1,0 +1,44 @@
+[
+  {
+    "name": "eganeganegan",
+    "html_url": "https://github.com/eganeganegan/eganeganegan",
+    "language": "Python",
+    "archived": false
+  },
+  {
+    "name": "EnsembleQL",
+    "html_url": "https://github.com/eganeganegan/EnsembleQL",
+    "language": "C++",
+    "archived": false
+  },
+  {
+    "name": "JlMol.jl",
+    "html_url": "https://github.com/eganeganegan/JlMol.jl",
+    "language": "C++",
+    "archived": false
+  },
+  {
+    "name": "MeshCompute",
+    "html_url": "https://github.com/eganeganegan/MeshCompute",
+    "language": "Rust",
+    "archived": false
+  },
+  {
+    "name": "ProteinTTY",
+    "html_url": "https://github.com/eganeganegan/ProteinTTY",
+    "language": "C++",
+    "archived": false
+  },
+  {
+    "name": "RibosomeAnalysis.jl",
+    "html_url": "https://github.com/eganeganegan/RibosomeAnalysis.jl",
+    "language": "Julia",
+    "archived": false
+  },
+  {
+    "name": "runwatch",
+    "html_url": "https://github.com/eganeganegan/runwatch",
+    "language": "Rust",
+    "archived": false
+  }
+]
