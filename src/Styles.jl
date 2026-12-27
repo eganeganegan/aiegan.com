@@ -88,6 +88,10 @@ const PROTEIN_CSS = raw"""
 .hud button { color: var(--ink); margin-right: 1rem; }
 .fallback { font: min(1.4vw, 1.34vh)/1.2 var(--mono); text-align: center; margin: 1.5rem auto; }
 .explore { margin-left: var(--edge); }
+/* Keep the linear fallback out of the first paint until the viewer selects a panel. */
+@media (scripting: enabled) {
+  #intro:not(.interactive) .reading { display: none; }
+}
 .reading { padding: 2rem 0; }
 .reading [data-node-page] { margin-block: 3rem; }
 .panel-lede { font-size: clamp(1.22rem, 2.1vw, 1.65rem); letter-spacing: -.025em; line-height: 1.35; }
